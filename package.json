@@ -1,0 +1,14 @@
+{
+  "name": "Scrim-s0bf3q58og",
+  "description": "https://scrimba.com/s0bf3q58og/head",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}

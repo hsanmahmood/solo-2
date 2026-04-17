@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    background-color: #1B244A;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.font {
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    font-size: 90px;
+}
+
+h2 {
+    background: black;
+    width: 120px;
+    margin: 20px;
+    margin-top: 10px;
+    color: #F94F6D;
+    padding: 15px 20px;
+    border-radius: 10px;
+}
+
+
+h3 {
+    font-size: 35px;
+    font-style: bold;
+    margin: 40px auto 10px auto;
+    color: white;
+}
+
+button {
+    border: 2px solid #9aabd8;
+    background: none;
+    border-radius: 5px;
+    color: #9aabd8;;
+    font-size: 15px;
+    margin: 2px;
+    margin-top: 0;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    padding: 10px;
+}
